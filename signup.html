@@ -9,23 +9,30 @@
     <body>
         <main>
             <h1>Anime Haven</h1>
-            <form>  
-                <fieldset><legend>Sing-up:</legend>    
-                <label for="username">Username:</label><input type="text" id="username" name="username"><br>
+            <form onsubmit="return validateForm()">
+                <fieldset><legend>Sing-up:</legend>  
+                <label for="full_name">Full Name:</label><input type="text" id="full_name" name="full_name"><br>
                 <label for="email">Email:</label><input type="text" id="email" name="email"><br>
-                <label for="password">Create Password:</label><input type="text" id="password" name="password"><br>
-                <label for="confirm_password">Confirm Password:</label><input type="text" id="confirm_password" name="confirm_password"><br>
+                <label for="prefered_contact">Preferred Contact Method:</label>
+                <select id="prefered_contact" name="prefered_contact">
+                    <option value="none"> None </option>
+                    <option value="email"> Email </option>
+                    <option value="phone"> Phone </option>
+                </select><br>
+                <label for="message">Message:</label><input type="text-area" id="message" name="message"><br>
+                <input type="submit">
                 </fieldset>
             </form> 
-            <form>  
+            <!--<form>  
                 <fieldset><legend>Log-in:</legend>    
                 <label for="login_username">Username:</label><input type="text" id="login_username" name="login_username"><br>
                 <label for="login_email">Email:</label><input type="text" id="login_email" name="login_email"><br>
                 <label for="login_password">Password:</label><input type="text" id="login_password" name="login_password"><br>
                 </fieldset>
             </form> 
-            <a href="index.html"><button class="btn">Submit</button></a>
+            <a href="index.html"><button class="btn">Submit</button></a> -->
         </main>
+        <script src="main.js"></script>
     </body>
     <footer>
         <p style="font-family: 'Courier New', Courier, monospace;">More <a href="about.html">about</a> us </p>
